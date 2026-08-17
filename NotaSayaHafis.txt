@@ -31,3 +31,11 @@ COMMAND
 7. git push branch -M main
 
 ssh-keygen -t ed25519 -C "email@gmail.com" - this too advance - production env
+
+SSH Key (Too Advance)
+-------------
+1. C:\Users
+2. ssh-keygen
+3. C:\Users\LAPTOP-BUBB99VA
+4. Open p(id_ed25519) open use notepad
+5. Copy Paste dekat Github SSH Key
