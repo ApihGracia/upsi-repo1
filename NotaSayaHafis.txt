@@ -1,0 +1,21 @@
+gitlab.com/isk6708
+
+VSC - Git
+IDE - VSCode
+Database -  MySQL, PostGres
+WSL - enable
+
+TABLE GEN X
+-------------
+table name - users
+id
+password
+email - varchar(255)
+address
+phone_no
+
+TABLE GEN Z
+------------
+users
+id
+details - JSON - Doccument Store
