@@ -19,3 +19,15 @@ TABLE GEN Z
 users
 id
 details - JSON - Doccument Store
+
+COMMAND
+------------
+1. git clone
+2. git init
+3. git status
+4. git pull
+5. git push
+6. git commit -m "message"
+7. git push branch -M main
+
+ssh-keygen -t ed25519 -C "email@gmail.com" - this too advance - production env
